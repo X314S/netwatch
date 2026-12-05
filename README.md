@@ -1,3 +1,5 @@
+![NetWatch dashboard](assets/NetWatchApp.jpg)
+
 <div align="center">
 
 ![Release](https://img.shields.io/github/v/release/X314S/netwatch?color=4FFF4D)

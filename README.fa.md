@@ -1,3 +1,5 @@
+![NetWatch dashboard](assets/NetWatchApp.jpg)
+
 # NetWatch
 
 [نسخهٔ English](README.md) · **فارسی**
